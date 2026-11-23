@@ -1,7 +1,14 @@
 {
-  "updated_date_cst": "2026-11-16",
-  "merged_count": 12,
+  "updated_date_cst": "2026-11-23",
+  "merged_count": 13,
   "pull_requests": [
+    {
+      "repository": "IvenKooLab/loci",
+      "number": 26,
+      "title": "fix(chunker): preserve fenced examples and citations",
+      "url": "https://github.com/IvenKooLab/loci/pull/26",
+      "merged_at": "2026-11-18T12:30:59Z"
+    },
     {
       "repository": "Windy3f3f3f3f/claude-code-from-scratch",
       "number": 17,
