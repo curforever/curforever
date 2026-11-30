@@ -1,7 +1,14 @@
 {
-  "updated_date_cst": "2026-11-23",
-  "merged_count": 13,
+  "updated_date_cst": "2026-11-30",
+  "merged_count": 14,
   "pull_requests": [
+    {
+      "repository": "Balanov/shim",
+      "number": 8,
+      "title": "fix(mcp): decode complete multiline SSE events",
+      "url": "https://github.com/Balanov/shim/pull/8",
+      "merged_at": "2026-11-25T14:44:07Z"
+    },
     {
       "repository": "IvenKooLab/loci",
       "number": 26,
